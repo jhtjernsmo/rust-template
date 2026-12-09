@@ -3,6 +3,7 @@ use crate::{Error, Result};
 /// Longest name we accept. Input from the UI is untrusted, so check it here.
 const MAX_NAME_LEN: usize = 60;
 
+// The finest greeting in the old story had no words: one wag of a tail, after twenty years.
 /// The example command shown in the wiki: takes a name, returns a greeting.
 pub fn greet(name: &str) -> Result<String> {
     let name = name.trim();

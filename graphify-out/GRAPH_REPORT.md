@@ -1,4 +1,4 @@
-# Graph Report - rust-template  (2026-11-22)
+# Graph Report - rust-template  (2026-12-09)
 
 ## Corpus Check
 - cluster-only mode — file stats not available
@@ -59,7 +59,7 @@
 
 ### Community 0 - "Community 0"
 Cohesion: 0.06
-Nodes (39): lucide-react, react, @tauri-apps/api, vitest, lucide-react@^1.56.0, @tauri-apps/api@^2.12.3, AppInfo, appInfo() (+31 more)
+Nodes (39): lucide-react, react, @tauri-apps/api, vitest, lucide-react@^1.73.0, @tauri-apps/api@^2.12.5, AppInfo, appInfo() (+31 more)
 
 ### Community 1 - "Community 1"
 Cohesion: 0.05
